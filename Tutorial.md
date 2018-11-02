@@ -1,4 +1,3 @@
-# Welcome to neighbors problem tutorial
 * Step 1: Create the data points - Header files: item.h, utils.h
 ```
 list<Item> dataPoints;
