@@ -91,5 +91,5 @@ cout << Nearest neighbor id: << nearestNeighbor.getId();
 cout << Nearest neighbor dist: << nearestDistance << "\n";
 ```
 
-* Step 6: Compilation - Take a look in experiments makefiles 
+* Step 6: Compilation - Take a look in the experiments makefiles 
 
