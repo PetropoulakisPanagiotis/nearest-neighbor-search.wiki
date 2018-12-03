@@ -51,7 +51,7 @@ if(status != SUCCESS){
   return;
 }
 
-int radius;
+int radius = 50;
 list<double> neighborsDistances;
 list<Item> neighbors;
 double nearestDistance;
