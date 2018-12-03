@@ -28,7 +28,7 @@ int l = 7, coefficient = 0.2, k = 9, w = 200;
 myMode = new lshEuclidean(coefficient, l, k, w);
 ```
 
-* Step 3: Train model with the data ponts
+* Step 3: Train model with the data points
 ```
 myModel->fit(dataPoints, status);
 if(status != SUCCESS){
