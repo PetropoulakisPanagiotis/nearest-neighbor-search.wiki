@@ -1,4 +1,4 @@
-* Step 1: Build vectors -> Header files: item.h, utils.h
+* Step 1: Build vectors. Header files: item.h and utils.h
 ```
 list<Item> dataPoints;
 errorCode status; // Keep errors
@@ -17,7 +17,7 @@ for(i = 0; i < n; i++){
 }
 ```
 
-* Step 2: Pick a model -> Header files: model.h, lshEuclidean.h or lshCosin.h or hypercubeEuclidean.h or hypercubeCosin.h
+* Step 2: Pick a model. Header files: model.h, lshEuclidean.h or lshCosin.h or hypercubeEuclidean.h or hypercubeCosin.h
 ```
 model* myModel;
 myModel = new lshEuclidean();
@@ -38,7 +38,7 @@ if(status != SUCCESS){
 }
 ```
 
-* Step 4: Find radius and nearest neighbors for a query vector
+* Step 4: Find the radius and the nearest neighbors for a query vector
 ```
 vector<double> queryComponents;
 for(i = 0; i < dim; i++)
@@ -91,4 +91,3 @@ cout << Nearest neighbor dist: << nearestDistance << "\n";
 ```
 
 * Step 6: Compilation. Take a look in the experiments makefiles 
-
