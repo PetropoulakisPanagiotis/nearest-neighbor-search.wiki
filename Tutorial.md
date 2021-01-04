@@ -1,4 +1,4 @@
-* Step 1: Build vectors. Header files: item.h and utils.h
+* Step 1: Build "random" vectors. Header files: item.h and utils.h
 ```
 list<Item> dataPoints;
 errorCode status; // Keep errors
