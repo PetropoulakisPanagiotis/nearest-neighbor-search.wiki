@@ -25,7 +25,7 @@ myModel = new lshEuclidean();
 or you can pick your favorable hyperparameters
 ```
 int l = 7, coefficient = 0.2, k = 9, w = 200;
-myMode = new lshEuclidean(coefficient, l, k, w);
+myModel = new lshEuclidean(coefficient, l, k, w);
 ```
 
 * Step 3: Train the model with the vectors
