@@ -16,7 +16,7 @@
 * L: Number of hash tables
 * K: Number of hash functions
 * W: Window size for euclidean metric. This value should be close to the real nearest neighbor.
-* Coefficient: Defines the table size of each hash table. Table size = n(number of data points) * coefficient(< 1)
+* Coefficient: Defines the table size of each hash table. Table size = n(number of data points) x coefficient(< 1)
 
 ## Αcknowledgements
 Ioannis z. Emiris Professor @ Department of Informatics & Telecommunications <br />
