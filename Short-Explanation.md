@@ -1,5 +1,5 @@
-* Lsh: L hash tables. 
-* Hypercube: a hypercube structure maps each vector with a vertice.
+* Lsh: L hash tables
+* Hypercube: a hypercube structure maps each vector with a vertice
 
 ## Lsh Euclidean Search
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/h_euclidean.png) <br /> <br />
