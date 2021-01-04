@@ -1,15 +1,15 @@
 * Lsh: L hash tables. 
 * Hypercube: a hypercube structure maps each vector with a vertice.
 
-## Hash functions: Lsh Euclidean
+## Lsh Euclidean Search
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/h_euclidean.png) <br /> <br />
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/hash_table_euclidean.png)
 
-## Hash functions: Lsh Cosine
+## Lsh Cosine Search
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/h_cosin.png) <br /> <br />
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/lsh_cosin.png)
 
-## Hash functions: Hypercube
+## Hypercube Search
 ![alt text](https://github.com/PetropoulakisPanagiotis/neighbors-problem/blob/master/images/hypercube.png)
 
 # Hyperparameters
