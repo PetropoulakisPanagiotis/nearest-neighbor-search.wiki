@@ -1,4 +1,4 @@
-* Step 1: Create the data points - Header files: item.h, utils.h
+* Step 1: Build vectors -> Header files: item.h, utils.h
 ```
 list<Item> dataPoints;
 errorCode status; // Keep errors
@@ -17,7 +17,7 @@ for(i = 0; i < n; i++){
 }
 ```
 
-* Step 2: Pick a model - Header files: model.h and lshEuclidean.h or lshCosin.h or hypercubeEuclidean.h or hypercubeCosin.h
+* Step 2: Pick a model -> Header files: model.h, lshEuclidean.h or lshCosin.h or hypercubeEuclidean.h or hypercubeCosin.h
 ```
 model* myModel;
 myModel = new lshEuclidean();
@@ -28,7 +28,7 @@ int l = 7, coefficient = 0.2, k = 9, w = 200;
 myMode = new lshEuclidean(coefficient, l, k, w);
 ```
 
-* Step 3: Train model with the data points
+* Step 3: Train the model with the vectors
 ```
 myModel->fit(dataPoints, status);
 if(status != SUCCESS){
@@ -38,7 +38,7 @@ if(status != SUCCESS){
 }
 ```
 
-* Step 4: Find radius and nearest neighbors for a query point
+* Step 4: Find radius and nearest neighbors for a query vector
 ```
 vector<double> queryComponents;
 for(i = 0; i < dim; i++)
@@ -74,7 +74,7 @@ if(status != SUCCESS){
 }
 ```
 
-* Step 5: Print neighbors - See item.h for more accessors 
+* Step 5: Print results. See item.h header for more accessor functions
 ```
 list<Item>::iterator iter;
 list<double>::iterator distances = neighborsDistances.begin(); 
@@ -90,5 +90,5 @@ cout << Nearest neighbor id: << nearestNeighbor.getId();
 cout << Nearest neighbor dist: << nearestDistance << "\n";
 ```
 
-* Step 6: Compilation - Take a look in the experiments makefiles 
+* Step 6: Compilation. Take a look in the experiments makefiles 
 
