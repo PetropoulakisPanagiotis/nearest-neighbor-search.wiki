@@ -1,2 +1,2 @@
-# Welcome to the Neighbors Problem Wiki <br />
-To get started with Neighbors Problem, click on any page in the sidebar to the right
+# Welcome to the nearest-neighbor-search Wiki <br />
+To get started with nearest-neighbor-search, click on any page in the sidebar to the right
